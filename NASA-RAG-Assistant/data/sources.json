@@ -1,0 +1,42 @@
+{
+  "01_solar_system_overview.md": {
+    "title": "Solar System Facts",
+    "organization": "NASA Science",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/"
+  },
+  "02_planet_profiles.md": {
+    "title": "About the Planets; Mercury Facts",
+    "organization": "NASA Science",
+    "url": "https://science.nasa.gov/solar-system/planets/"
+  },
+  "03_sun_and_solar_activity.md": {
+    "title": "Our Sun: Facts",
+    "organization": "NASA Science",
+    "url": "https://science.nasa.gov/sun/facts/"
+  },
+  "04_dwarf_planets.md": {
+    "title": "Pluto & Dwarf Planets; Ceres Facts",
+    "organization": "NASA Science",
+    "url": "https://science.nasa.gov/dwarf-planets/"
+  },
+  "05_moons_and_rings.md": {
+    "title": "Moons: Facts",
+    "organization": "NASA Science",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/"
+  },
+  "06_asteroids_comets_and_meteoroids.md": {
+    "title": "Solar System Facts",
+    "organization": "NASA Science",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/"
+  },
+  "07_kuiper_belt_and_oort_cloud.md": {
+    "title": "Kuiper Belt Facts; Oort Cloud Facts",
+    "organization": "NASA Science",
+    "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/"
+  },
+  "08_space_exploration.md": {
+    "title": "Solar System Exploration",
+    "organization": "NASA Science",
+    "url": "https://science.nasa.gov/solar-system/"
+  }
+}
